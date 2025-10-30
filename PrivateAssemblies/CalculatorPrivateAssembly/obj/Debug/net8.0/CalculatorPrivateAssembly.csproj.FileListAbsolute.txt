@@ -1,0 +1,11 @@
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\bin\Debug\net8.0\CalculatorPrivateAssembly.deps.json
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\bin\Debug\net8.0\CalculatorPrivateAssembly.dll
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\bin\Debug\net8.0\CalculatorPrivateAssembly.pdb
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\CalculatorPrivateAssembly.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\CalculatorPrivateAssembly.AssemblyInfoInputs.cache
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\CalculatorPrivateAssembly.AssemblyInfo.cs
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\CalculatorPrivateAssembly.csproj.CoreCompileInputs.cache
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\CalculatorPrivateAssembly.dll
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\refint\CalculatorPrivateAssembly.dll
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\CalculatorPrivateAssembly.pdb
+C:\Users\Faith\source\repos\PrivateAssemblies\CalculatorPrivateAssembly\obj\Debug\net8.0\ref\CalculatorPrivateAssembly.dll
